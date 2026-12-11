@@ -1,0 +1,686 @@
+[
+ {
+  "id": "q01",
+  "type": "answerable",
+  "question": "What is the supply voltage range of the KM-32L microcontroller?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "1.8 V to 3.6 V"
+  ],
+  "answer_contains": [
+   "1.8 V",
+   "3.6 V"
+  ]
+ },
+ {
+  "id": "q02",
+  "type": "answerable",
+  "question": "How much current does the KM-32L draw in Stop mode?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "2.1 µA"
+  ],
+  "answer_contains": [
+   "2.1 µA"
+  ]
+ },
+ {
+  "id": "q03",
+  "type": "answerable",
+  "question": "How long does the KM-32L take to wake up from Standby mode?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "60 µs"
+  ],
+  "answer_contains": [
+   "60 µs"
+  ]
+ },
+ {
+  "id": "q04",
+  "type": "answerable",
+  "question": "What is the maximum sampling rate of the KM-32L ADC?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "2.5 Msps"
+  ],
+  "answer_contains": [
+   "2.5 Msps"
+  ]
+ },
+ {
+  "id": "q05",
+  "type": "answerable",
+  "question": "How many erase/write cycles can each flash page of the microcontroller endure?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "10,000 erase/write cycles"
+  ],
+  "answer_contains": [
+   "10,000"
+  ]
+ },
+ {
+  "id": "q06",
+  "type": "answerable",
+  "question": "What is the absolute maximum supply voltage of the KM-32L?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "-0.3 V to 4.0 V"
+  ],
+  "answer_contains": [
+   "4.0 V"
+  ]
+ },
+ {
+  "id": "q07",
+  "type": "answerable",
+  "question": "Which pins of the KM-32L are 5 V tolerant?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "PA0 to PA7 are 5 V tolerant"
+  ],
+  "answer_contains": [
+   "PA0",
+   "PA7"
+  ]
+ },
+ {
+  "id": "q08",
+  "type": "answerable",
+  "question": "What temperature range does the E suffix of the KM-32L stand for?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "+105 °C"
+  ],
+  "answer_contains": [
+   "105"
+  ]
+ },
+ {
+  "id": "q09",
+  "type": "answerable",
+  "question": "How fast can the I2C interfaces of the KM-32L run?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "1 MHz (Fast-mode Plus)"
+  ],
+  "answer_contains": [
+   "1 MHz"
+  ]
+ },
+ {
+  "id": "q10",
+  "type": "answerable",
+  "question": "What timeout range does the KM-32L independent watchdog support?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "125 µs up to 32 s"
+  ],
+  "answer_contains": [
+   "32 s"
+  ]
+ },
+ {
+  "id": "q11",
+  "type": "answerable",
+  "question": "How much power does the chip consume per megahertz when it is running code?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "45 µA/MHz"
+  ],
+  "answer_contains": [
+   "45 µA/MHz"
+  ]
+ },
+ {
+  "id": "q12",
+  "type": "answerable",
+  "question": "How many flash wait states are needed above 48 MHz?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "flash wait states"
+  ],
+  "answer_contains": [
+   "3"
+  ]
+ },
+ {
+  "id": "q13",
+  "type": "answerable",
+  "question": "Which part of the SRAM keeps its contents in Stop mode?",
+  "source": "km32l_mcu_datasheet.md",
+  "evidence": [
+   "only SRAM2 keeps its content in Stop mode"
+  ],
+  "answer_contains": [
+   "SRAM2"
+  ]
+ },
+ {
+  "id": "q14",
+  "type": "answerable",
+  "question": "What input voltage range does the KPB-500 accept?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "4.5 V to 28 V"
+  ],
+  "answer_contains": [
+   "4.5 V",
+   "28 V"
+  ]
+ },
+ {
+  "id": "q15",
+  "type": "answerable",
+  "question": "What is the formula for the output voltage of the KPB-500?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "VOUT = 0.8 V x (1 + R1 / R2)"
+  ],
+  "answer_contains": [
+   "R1",
+   "R2"
+  ]
+ },
+ {
+  "id": "q16",
+  "type": "answerable",
+  "question": "Which feedback resistor values give a 5 V output on the KPB-500?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "R1 = 52.3 kOhm"
+  ],
+  "answer_contains": [
+   "52.3 kOhm"
+  ]
+ },
+ {
+  "id": "q17",
+  "type": "answerable",
+  "question": "What RT resistor is needed for a 1 MHz switching frequency?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "1 MHz needs a 50 kOhm resistor"
+  ],
+  "answer_contains": [
+   "50 kOhm"
+  ]
+ },
+ {
+  "id": "q18",
+  "type": "answerable",
+  "question": "At what junction temperature does the KPB-500 thermal shutdown trigger?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "165 °C"
+  ],
+  "answer_contains": [
+   "165 °C"
+  ]
+ },
+ {
+  "id": "q19",
+  "type": "answerable",
+  "question": "Which inductor value is recommended for converting 12 V to 5 V at 500 kHz?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "4.7 µH"
+  ],
+  "answer_contains": [
+   "4.7 µH"
+  ]
+ },
+ {
+  "id": "q20",
+  "type": "answerable",
+  "question": "At what input voltage does the buck converter's under-voltage lockout let it start?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "above 4.2 V"
+  ],
+  "answer_contains": [
+   "4.2 V"
+  ]
+ },
+ {
+  "id": "q21",
+  "type": "answerable",
+  "question": "How much does the converter's junction heat up above ambient when delivering 5 A at 5 V?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "77 °C"
+  ],
+  "answer_contains": [
+   "77 °C"
+  ]
+ },
+ {
+  "id": "q22",
+  "type": "answerable",
+  "question": "Where should the input capacitors of the buck converter be placed on the PCB?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "as close as possible to the VIN and PGND pins"
+  ],
+  "answer_contains": [
+   "VIN",
+   "PGND"
+  ]
+ },
+ {
+  "id": "q23",
+  "type": "answerable",
+  "question": "What is the cycle-by-cycle current limit of the KPB-500?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "7.5 A typical"
+  ],
+  "answer_contains": [
+   "7.5 A"
+  ]
+ },
+ {
+  "id": "q24",
+  "type": "answerable",
+  "question": "How long is the default soft-start ramp of the KPB-500?",
+  "source": "kpb500_buck_converter.md",
+  "evidence": [
+   "2 ms by default"
+  ],
+  "answer_contains": [
+   "2 ms"
+  ]
+ },
+ {
+  "id": "q25",
+  "type": "answerable",
+  "question": "What is the I2C address of the KTH-20 sensor?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "0x44 when the ADDR pin"
+  ],
+  "answer_contains": [
+   "0x44"
+  ]
+ },
+ {
+  "id": "q26",
+  "type": "answerable",
+  "question": "What is the temperature accuracy of the KTH-20?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "+/-0.2 °C"
+  ],
+  "answer_contains": [
+   "0.2 °C"
+  ]
+ },
+ {
+  "id": "q27",
+  "type": "answerable",
+  "question": "How do I convert the raw KTH-20 temperature value to degrees Celsius?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "-45 + 175 x S_T / 65535"
+  ],
+  "answer_contains": [
+   "175"
+  ]
+ },
+ {
+  "id": "q28",
+  "type": "answerable",
+  "question": "Which CRC polynomial does the humidity sensor use?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "polynomial 0x31"
+  ],
+  "answer_contains": [
+   "0x31"
+  ]
+ },
+ {
+  "id": "q29",
+  "type": "answerable",
+  "question": "Which KTH-20 command starts a high repeatability measurement?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "| 0xA1 |"
+  ],
+  "answer_contains": [
+   "0xA1"
+  ]
+ },
+ {
+  "id": "q30",
+  "type": "answerable",
+  "question": "How long does a high-repeatability measurement of the KTH-20 take?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "8.3 ms"
+  ],
+  "answer_contains": [
+   "8.3 ms"
+  ]
+ },
+ {
+  "id": "q31",
+  "type": "answerable",
+  "question": "What is the maximum duty cycle for the KTH-20 heater?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "duty cycle above 10 %"
+  ],
+  "answer_contains": [
+   "10 %"
+  ]
+ },
+ {
+  "id": "q32",
+  "type": "answerable",
+  "question": "How much current does the humidity sensor use when it is doing nothing?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "idle current is 0.08 µA"
+  ],
+  "answer_contains": [
+   "0.08 µA"
+  ]
+ },
+ {
+  "id": "q33",
+  "type": "answerable",
+  "question": "What can cause an offset in the KTH-20 humidity reading?",
+  "source": "kth20_sensor_datasheet.md",
+  "evidence": [
+   "solvent vapours"
+  ],
+  "answer_contains": [
+   "solvent"
+  ]
+ },
+ {
+  "id": "q34",
+  "type": "answerable",
+  "question": "What is the receiver sensitivity of the KRF-868 at SF12?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "-137 dBm"
+  ],
+  "answer_contains": [
+   "-137 dBm"
+  ]
+ },
+ {
+  "id": "q35",
+  "type": "answerable",
+  "question": "How much current does the KRF-868 draw when transmitting at +20 dBm?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "118 mA"
+  ],
+  "answer_contains": [
+   "118 mA"
+  ]
+ },
+ {
+  "id": "q36",
+  "type": "answerable",
+  "question": "What is the default UART baud rate of the KRF-868 radio module?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "115200 baud, 8 data bits"
+  ],
+  "answer_contains": [
+   "115200"
+  ]
+ },
+ {
+  "id": "q37",
+  "type": "answerable",
+  "question": "Which AT command sets the spreading factor of the radio?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "AT+SF="
+  ],
+  "answer_contains": [
+   "AT+SF"
+  ]
+ },
+ {
+  "id": "q38",
+  "type": "answerable",
+  "question": "What does the error ERR:4 mean on the KRF-868?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "ERR:4 duty-cycle limit reached"
+  ],
+  "answer_contains": [
+   "duty-cycle limit"
+  ]
+ },
+ {
+  "id": "q39",
+  "type": "answerable",
+  "question": "Which frequency band does the KRF-868 cover for India?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "865 MHz to 867 MHz band (IN865)"
+  ],
+  "answer_contains": [
+   "865 MHz",
+   "867 MHz"
+  ]
+ },
+ {
+  "id": "q40",
+  "type": "answerable",
+  "question": "How far can the long-range radio communicate?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "up to 12 km"
+  ],
+  "answer_contains": [
+   "12 km"
+  ]
+ },
+ {
+  "id": "q41",
+  "type": "answerable",
+  "question": "How long must a device wait after sending a 1.3 s packet on a sub-band with a 1 % duty cycle?",
+  "source": "krf868_radio_module.md",
+  "evidence": [
+   "about 130 s"
+  ],
+  "answer_contains": [
+   "130 s"
+  ]
+ },
+ {
+  "id": "q42",
+  "type": "answerable",
+  "question": "How do I put the Explorer Board into UF2 bootloader mode?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "Double-tap the reset button SW1"
+  ],
+  "answer_contains": [
+   "double-tap"
+  ]
+ },
+ {
+  "id": "q43",
+  "type": "answerable",
+  "question": "Which jumper must be removed to measure the MCU current on the Explorer Board?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "MCU current measurement"
+  ],
+  "answer_contains": [
+   "JP2"
+  ]
+ },
+ {
+  "id": "q44",
+  "type": "answerable",
+  "question": "The radio on my Explorer Board does not respond to AT commands. What should I check?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "jumper JP4 is fitted"
+  ],
+  "answer_contains": [
+   "JP4"
+  ]
+ },
+ {
+  "id": "q45",
+  "type": "answerable",
+  "question": "What is the battery charging current of the Explorer Board?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "charges the battery at 500 mA"
+  ],
+  "answer_contains": [
+   "500 mA"
+  ]
+ },
+ {
+  "id": "q46",
+  "type": "answerable",
+  "question": "Which MCU pin is the Explorer Board user LED connected to?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "user LED on pin PB5"
+  ],
+  "answer_contains": [
+   "PB5"
+  ]
+ },
+ {
+  "id": "q47",
+  "type": "answerable",
+  "question": "Why is the sleep current of my Explorer Board higher than the datasheet value?",
+  "source": "explorer_board_user_guide.md",
+  "evidence": [
+   "Cut solder bridge SB3"
+  ],
+  "answer_contains": [
+   "SB3"
+  ]
+ },
+ {
+  "id": "q48",
+  "type": "answerable",
+  "question": "How do I read the battery voltage on the Explorer Board in firmware?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "adc_read_mv(5)"
+  ],
+  "answer_contains": [
+   "adc_read_mv(5)"
+  ]
+ },
+ {
+  "id": "q49",
+  "type": "answerable",
+  "question": "Which Python version does the Kestrel SDK require?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "Python 3.10 or newer"
+  ],
+  "answer_contains": [
+   "3.10"
+  ]
+ },
+ {
+  "id": "q50",
+  "type": "answerable",
+  "question": "What does the SDK error code KS_ERR_NACK mean?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "KS_ERR_NACK = -5"
+  ],
+  "answer_contains": [
+   "acknowledge"
+  ]
+ },
+ {
+  "id": "q51",
+  "type": "answerable",
+  "question": "What happens if ota_confirm() is not called after an OTA update?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "rolls back to the previous image"
+  ],
+  "answer_contains": [
+   "rolls back"
+  ]
+ },
+ {
+  "id": "q52",
+  "type": "answerable",
+  "question": "What is the maximum timeout I can pass to wdt_start?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "up to 32000 ms"
+  ],
+  "answer_contains": [
+   "32000 ms"
+  ]
+ },
+ {
+  "id": "q53",
+  "type": "answerable",
+  "question": "Which SDK version must be used for KM-32L silicon revision A?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "must use SDK 1.x"
+  ],
+  "answer_contains": [
+   "SDK 1.x"
+  ]
+ },
+ {
+  "id": "q54",
+  "type": "answerable",
+  "question": "How large is each OTA application slot?",
+  "source": "kestrel_sdk_guide.pdf",
+  "evidence": [
+   "240 KB each"
+  ],
+  "answer_contains": [
+   "240 KB"
+  ]
+ },
+ {
+  "id": "u01",
+  "type": "unanswerable",
+  "question": "What is the unit price of the KM-32L in volume?"
+ },
+ {
+  "id": "u02",
+  "type": "unanswerable",
+  "question": "Does the KRF-868 support Bluetooth Low Energy?"
+ },
+ {
+  "id": "u03",
+  "type": "unanswerable",
+  "question": "Who is the CEO of Kestrel Microsystems?"
+ },
+ {
+  "id": "u04",
+  "type": "unanswerable",
+  "question": "Does the KTH-20 sensor measure barometric pressure?"
+ },
+ {
+  "id": "u05",
+  "type": "unanswerable",
+  "question": "When will version 3.0 of the Kestrel SDK be released?"
+ },
+ {
+  "id": "u06",
+  "type": "unanswerable",
+  "question": "What is the maximum altitude rating of the Explorer Board?"
+ }
+]
